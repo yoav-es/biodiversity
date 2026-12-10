@@ -1,5 +1,10 @@
 # Biodiversity in U.S. National Parks
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Python 3.11+](https://img.shields.io/badge/Python_3.11+-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+
 This repository contains a reproducible analysis of species observations across U.S. National Parks. The primary artifact is a Jupyter notebook and a supporting Python package (`biodiversity/`) containing extracted helper modules for data processing, analysis, and visualization.
 
 ## Quick Highlights
